@@ -3,7 +3,7 @@ const profile = {
   playTime: 300,
 
   changeUsername(newName)  {
-    this.username
+    this.username = newName;
   },
 
   updatePlayTime(hours) {
